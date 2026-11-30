@@ -11,6 +11,6 @@ if (BIO.length > 160 || BIO.trim().length === 0) {
   throw new Error(`bio must be 1-160 characters, got ${BIO.length}`);
 }
 
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-mkdirSync(outDir, { recursive: true });
-writeFileSync(join(outDir, "entry.txt"), BIO, "utf8");
+const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+mkdirSync(outputDir, { recursive: true });
+writeFileSync(join(outputDir, "entry.txt"), BIO, "utf8");
